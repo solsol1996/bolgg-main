@@ -27,6 +27,7 @@
             <p>Nie masz konta? <a href="#" id="showRegister">Zarejestruj się</a></p>
 
 <?php
+// sprawdzenie czy istnieje komunikat w sesji
 if(isset($_SESSION["msg"])){
   echo $_SESSION["msg"];
   unset($_SESSION["msg"]);  
